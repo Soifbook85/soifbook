@@ -1,1 +1,235 @@
 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOIFBOOK - Livres d'occasion chaleureux</title>
+    <style>
+        :root {
+            --cream: #FDFBF7;
+            --terracotta: #C87A53;
+            --dark-wood: #4A3525;
+            --soft-gold: #DEB887;
+            --text-color: #5A4A42;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--cream);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(rgba(74, 53, 37, 0.85), rgba(74, 53, 37, 0.85)), url('https://unsplash.com') no-repeat center center/cover;
+            color: var(--cream);
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .header-content h1 {
+            font-size: 3.5rem;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            color: var(--soft-gold);
+        }
+
+        .header-content p {
+            font-size: 1.3rem;
+            font-style: italic;
+            margin-bottom: 30px;
+        }
+
+        .btn-vinted {
+            display: inline-block;
+            background-color: var(--terracotta);
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .btn-vinted:hover {
+            background-color: var(--dark-wood);
+            transform: translateY(-2px);
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .intro {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 60px auto;
+            background: white;
+            padding: 40px 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(74, 53, 37, 0.03);
+            border-left: 5px solid var(--terracotta);
+        }
+
+        .intro h2 {
+            color: var(--dark-wood);
+            margin-bottom: 20px;
+        }
+
+        .intro p {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+
+        .truck-highlight {
+            background-color: #FDF4EE;
+            padding: 15px;
+            border-radius: 8px;
+            color: var(--dark-wood);
+            font-weight: 500;
+            margin-top: 20px;
+            border: 1px dashed var(--terracotta);
+        }
+
+        .sections-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(74, 53, 37, 0.05);
+            border-top: 4px solid var(--terracotta);
+            text-align: center;
+        }
+
+        .card h3 {
+            color: var(--dark-wood);
+            margin-bottom: 15px;
+        }
+
+        .calculator {
+            background: #F4EFEA;
+            border-radius: 12px;
+            padding: 40px 20px;
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .calculator h3 {
+            color: var(--dark-wood);
+            margin-bottom: 10px;
+        }
+
+        .calculator input {
+            padding: 10px;
+            width: 100px;
+            border: 2px solid var(--soft-gold);
+            border-radius: 6px;
+            font-size: 1rem;
+            text-align: center;
+            margin: 15px 0;
+        }
+
+        .calc-result {
+            font-weight: bold;
+            color: var(--terracotta);
+            margin-top: 10px;
+            font-size: 1.1rem;
+        }
+
+        footer {
+            background-color: var(--dark-wood);
+            color: var(--cream);
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>SOIFBOOK</h1>
+            <p>Nourrir votre soif de lecture, une page à la fois.</p>
+            <a href="https://vinted.fr" target="_blank" class="btn-vinted">Découvrir mes livres sur Vinted 📚</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="intro">
+            <h2>Bienvenue chez SOIFBOOK !</h2>
+            <p>Passionné(e) de lecture, curieux ou grand dévoreur de pages ? Vous êtes ici chez vous. Mon objectif est simple : répondre à toutes vos envies de lecture en sélectionnant avec soin des livres d'occasion en excellent état.</p>
+            <p>Du roman au thriller, en passant par le développement personnel, l'histoire ou la jeunesse... mon catalogue évolue chaque jour pour s'adapter à toutes vos demandes.</p>
+            
+            <div class="truck-highlight">
+                🚚 <strong>Prochainement sur les routes :</strong> En attendant le lancement officiel de mon <strong>Booktruck dans le Nord-Ouest Vendéen</strong>, c'est ici et sur ma boutique Vinted que l'aventure commence ! Retrouvez-moi dès maintenant en ligne pour préparer vos futures lectures.
+            </div>
+        </section>
+
+        <section class="sections-grid">
+            <div class="card">
+                <h3>📚 Pour tous les goûts</h3>
+                <p>Pas de jaloux ! Je n'ai pas de genre préféré : mon catalogue est éclectique pour s'adapter précisément à ce que VOUS cherchez.</p>
+            </div>
+            <div class="card">
+                <h3>🌱 Seconde main, premier choix</h3>
+                <p>Acheter d'occasion chez SOIFBOOK, c'est s'offrir un livre impeccable tout en faisant un geste responsable pour la planète.</p>
+            </div>
+            <div class="card">
+                <h3>📦 Expédition rapide</h3>
+                <p>Vos colis sont préparés chaleureusement et protégés avec soin pour arriver chez vous en parfait état.</p>
+            </div>
+        </section>
+
+        <section class="calculator">
+            <h3>💡 Astuce : Réduisez vos frais de port !</h3>
+            <p>Ne payez pas les frais de livraison plusieurs fois. Sur Vinted, regrouper vos livres permet d'économiser sur l'envoi.</p>
+            <label for="book-count">Combien de livres souhaitez-vous ajouter à votre lot ?</label><br>
+            <input type="number" id="book-count" min="1" max="20" value="1" oninput="calculateSavings()">
+            <div id="calc-output" class="calc-result">Créez un lot directement sur Vinted pour bénéficier des réductions automatiques !</div>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2026 SOIFBOOK - Votre librairie d'occasion en ligne et bientôt sur les routes du Nord-Ouest Vendéen.</p>
+        <a href="https://vinted.fr" target="_blank" class="btn-vinted" style="font-size: 0.9rem; padding: 8px 20px;">Accéder à ma boutique Vinted</a>
+    </footer>
+
+    <script>
+        function calculateSavings() {
+            const count = document.getElementById('book-count').value;
+            const output = document.getElementById('calc-output');
+            
+            if (count <= 1) {
+                output.innerHTML = "Créez un lot directement sur Vinted pour bénéficier des réductions automatiques !";
+            } else if (count >= 2 && count <= 3) {
+                output.innerHTML = "💡 Économisez généralement jusqu'à -10% sur votre lot et optimisez vos frais de port !";
+            } else {
+                output.innerHTML = "🔥 Super Lot ! Économisez jusqu'à -20% ou -30% selon les réductions de ma boutique !";
+            }
+        }
+    </script>
+
+</body>
+</html>
